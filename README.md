@@ -4,7 +4,7 @@ A modern and responsive **Pricing Cards UI** built using React.js. This project 
 
 ## 🚀 Live Demo
 
-🔗 [View Live Website]([YOUR_DEPLOYED_NETLIFY_URL](https://pricing-cards-responsive.netlify.app/))
+🔗 [View Live Website](https://pricing-cards-responsive.netlify.app/)
 
 ## ✨ Features
 
