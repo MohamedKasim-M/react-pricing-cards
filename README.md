@@ -1,16 +1,72 @@
-# React + Vite
+# 💳 React Pricing Cards UI
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A modern and responsive **Pricing Cards UI** built using React.js. This project demonstrates dynamic data rendering with the JavaScript `.map()` method and reusable React components to display multiple pricing plans.
 
-Currently, two official plugins are available:
+## 🚀 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🔗 [View Live Website](YOUR_DEPLOYED_NETLIFY_URL)
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- 📱 Fully responsive design (Desktop, Tablet & Mobile).
+- ⚛️ Built with React.js.
+- 🔄 Dynamic pricing card rendering using `.map()`.
+- 🧩 Reusable `PricingCard` component.
+- 📂 Separate data management using `pricingData.js`.
+- 🎨 Modern gradient background and buttons.
+- ✨ Smooth hover effects and clean UI.
+- 🔤 Open Sans Google Font.
 
-## Expanding the Oxlint configuration
+## 🛠️ Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- React.js
+- JavaScript (ES6+)
+- HTML5
+- CSS3
+- Google Fonts
+- Vite
+
+## 📁 Project Structure
+
+```text
+react-pricing-cards/
+│
+├── public/
+├── src/
+│   ├── components/
+│   │   └── PricingCard.jsx
+│   │
+│   ├── data/
+│   │   └── pricingData.js
+│   │
+│   ├── App.jsx
+│   ├── App.css
+│   └── main.jsx
+│
+├── index.html
+├── package.json
+└── README.md
+```
+
+## 📱 Responsive Design
+
+The application is designed to work smoothly across different screen sizes:
+
+- 💻 Desktop
+- 📱 Tablet
+- 📲 Mobile
+
+CSS media queries are used to ensure a consistent and user-friendly experience.
+
+## 🎯 Learning Objectives
+
+- Understand React component-based architecture.
+- Learn how to pass data using props.
+- Practice rendering dynamic elements using `.map()`.
+- Organize project data into separate files.
+- Build responsive layouts using CSS.
+- Improve frontend development skills.
+
+## 🤝 Connect With Me
+ 💼 LinkedIn : [Mohamed Kasim](https://www.linkedin.com/in/mohamedkasim-m/)
+---
